@@ -1,3 +1,3 @@
 ---
-**This is the footer.**
+**&copy; 2024 Alex Povad.**
 ---
